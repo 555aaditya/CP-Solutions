@@ -8,7 +8,7 @@ Codeforces, LeetCode, CSES, CodeChef &amp; GeeksforGeeks solutions, organized cl
 
 Synced automatically by SolveBase.
 
-**Total solved: 0**
+**Total solved: 5**
 
 ## Codeforces
 
@@ -25,11 +25,15 @@ Solutions by [a86520](https://codeforces.com/profile/a86520), organized by diffi
 
 Solutions organized by primary topic folder.
 
-**Solved: 0**
+**Solved: 5**
 
 | Topic | Solved |
 | --- | --- |
-| — | 0 |
+| [binary-search](./leetcode/binary-search) | 1 |
+| [graph](./leetcode/graph) | 1 |
+| [hash-table](./leetcode/hash-table) | 1 |
+| [two-pointers](./leetcode/two-pointers) | 1 |
+| [union-find](./leetcode/union-find) | 1 |
 
 
 ## CSES
