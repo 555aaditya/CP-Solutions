@@ -8,7 +8,7 @@ Codeforces, LeetCode, CSES, CodeChef &amp; GeeksforGeeks solutions, organized cl
 
 Synced automatically by SolveBase.
 
-**Total solved: 428**
+**Total solved: 429**
 
 ## Codeforces
 
@@ -25,7 +25,7 @@ Solutions by [a86520](https://codeforces.com/profile/a86520), organized by diffi
 
 Solutions organized by primary topic folder.
 
-**Solved: 428**
+**Solved: 429**
 
 | Topic | Solved |
 | --- | --- |
@@ -45,7 +45,7 @@ Solutions organized by primary topic folder.
 | [misc](./leetcode/misc) | 7 |
 | [segment-tree](./leetcode/segment-tree) | 8 |
 | [sliding-window](./leetcode/sliding-window) | 16 |
-| [stack](./leetcode/stack) | 12 |
+| [stack](./leetcode/stack) | 13 |
 | [string](./leetcode/string) | 25 |
 | [tree](./leetcode/tree) | 8 |
 | [trie](./leetcode/trie) | 6 |
