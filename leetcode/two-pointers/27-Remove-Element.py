@@ -1,0 +1,11 @@
+class Solution:
+    def removeElement(self, arr: List[int], val: int) -> int:
+        #last non-value index
+        j = 0
+
+        for i in range(len(arr)):
+            if(arr[i] != val):
+                arr[i], arr[j] = arr[j], arr[i]
+                j+=1
+
+        return j
