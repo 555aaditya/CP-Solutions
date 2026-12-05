@@ -8,7 +8,7 @@ Codeforces, LeetCode, CSES, CodeChef &amp; GeeksforGeeks solutions, organized cl
 
 Synced automatically by SolveBase.
 
-**Total solved: 5**
+**Total solved: 395**
 
 ## Codeforces
 
@@ -25,15 +25,31 @@ Solutions by [a86520](https://codeforces.com/profile/a86520), organized by diffi
 
 Solutions organized by primary topic folder.
 
-**Solved: 5**
+**Solved: 395**
 
 | Topic | Solved |
 | --- | --- |
-| [binary-search](./leetcode/binary-search) | 1 |
-| [graph](./leetcode/graph) | 1 |
-| [hash-table](./leetcode/hash-table) | 1 |
-| [two-pointers](./leetcode/two-pointers) | 1 |
-| [union-find](./leetcode/union-find) | 1 |
+| [array](./leetcode/array) | 77 |
+| [backtracking](./leetcode/backtracking) | 6 |
+| [binary-search](./leetcode/binary-search) | 36 |
+| [bit-manipulation](./leetcode/bit-manipulation) | 1 |
+| [breadth-first-search](./leetcode/breadth-first-search) | 5 |
+| [dynamic-programming](./leetcode/dynamic-programming) | 62 |
+| [enumeration](./leetcode/enumeration) | 1 |
+| [graph](./leetcode/graph) | 8 |
+| [hash-table](./leetcode/hash-table) | 43 |
+| [heap-priority-queue](./leetcode/heap-priority-queue) | 11 |
+| [linked-list](./leetcode/linked-list) | 3 |
+| [math](./leetcode/math) | 29 |
+| [misc](./leetcode/misc) | 5 |
+| [segment-tree](./leetcode/segment-tree) | 8 |
+| [sliding-window](./leetcode/sliding-window) | 16 |
+| [stack](./leetcode/stack) | 12 |
+| [string](./leetcode/string) | 25 |
+| [tree](./leetcode/tree) | 8 |
+| [trie](./leetcode/trie) | 6 |
+| [two-pointers](./leetcode/two-pointers) | 26 |
+| [union-find](./leetcode/union-find) | 7 |
 
 
 ## CSES
